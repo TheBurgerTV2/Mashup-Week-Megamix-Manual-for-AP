@@ -4761,7 +4761,7 @@
     "requires": "|Heaven Ascension DIO| AND |Reanimatedd| AND |Club Bangers| AND ({sourcesanity_always_true()} OR (|Zombies| AND |JoJo's Bizarre Adventure Major Antagonists| AND |Newgrounds Creators/Creations| AND |French Touch| AND |Eddsworld/Collaborators| AND |Big Beat| AND |Plunderphonics| AND |Religion| AND |Vampires|))"
   },
   {
-    "name": "Party All Christmas",
+    "name": "Party All Christmas!",
     "region": "Losers Round 2",
     "category": [
       "Gustavo Rocque"
@@ -5214,85 +5214,87 @@
     "requires": "|Snailiens| AND |Scatman & Hatman|"
   },
   {
-    "name": "dual song",
+    "name": "CAN’T WAIT TO SEE SUNLIGHT",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Lil Darkie",
+      "MTT! Tour",
+      "Hot Ones"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Lil Darkie| AND |MTT! Tour| AND |Hot Ones|"
   },
   {
-    "name": "dual song",
+    "name": "Mechanical Charming",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Cadence",
+      "Susie Haltmann"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Cadence| AND |Susie Haltmann|"
   },
   {
-    "name": "dual song",
+    "name": "Mutes and Mutiny",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Reanimatedd",
+      "Black Mamba Farquaaad"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Reanimatedd| AND |Black Mamba Farquaaad|"
   },
   {
-    "name": "dual song",
+    "name": "Bop 'Em, Sock 'Em",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Elliana",
+      "Detective Hat Kid"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Elliana| AND |Detective Hat Kid|"
   },
   {
-    "name": "dual song",
+    "name": "by the azure",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Elliana",
+      "Detective Hat Kid"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Elliana| AND |Detective Hat Kid|"
   },
   {
-    "name": "dual song",
+    "name": "Survival Of The Fittest",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Tyler & The Grinch",
+      "Ace D. Copular"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Tyler & The Grinch| AND |Ace D. Copular|"
   },
   {
-    "name": "dual song",
+    "name": "a lover + a friend",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "lofi girl",
+      "Rick Hentai"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|lofi girl| AND |Rick Hentai|"
   },
   {
-    "name": "dual song",
+    "name": "Call Me Sometime",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "lofi girl",
+      "Rick Hentai"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|lofi girl| AND |Rick Hentai|"
   },
   {
-    "name": "dual song",
+    "name": "One With The Stars",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Snailiens",
+      "gSports",
+      "MAD/EON"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Snailiens| AND |gSports| AND |MAD/EON|"
   },
   {
     "name": "dual song",
