@@ -5297,255 +5297,287 @@
     "requires": "|Snailiens| AND |gSports| AND |MAD/EON|"
   },
   {
-    "name": "dual song",
+    "name": "Phoenix Unbroken",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Neil Cipher",
+      "Cadence"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Neil Cipher| AND |Cadence|"
+  },
+  {
+    "name": "Dancing Flight Just For Me",
+    "region": "Losers Round 2",
+    "category": [
+      "Charles “All-Star” Barkley",
+      "Hot Ones",
+      "Elliana"
+    ],
+    "requires": "|Charles “All-Star” Barkley| AND |Hot Ones| AND |Elliana|"
+  },
+  {
+    "name": "sv_cheats 1",
+    "region": "Losers Round 2",
+    "category": [
+      "Head Chef Heavy",
+      "MAD/EON"
+    ],
+    "requires": "|Head Chef Heavy| AND |MAD/EON|"
+  },
+  {
+    "name": "Red and Blu",
+    "region": "Losers Round 2",
+    "category": [
+      "Head Chef Heavy",
+      "MAD/EON"
+    ],
+    "requires": "|Head Chef Heavy| AND |MAD/EON|"
+  },
+  {
+    "name": "Horse Girl Bloodlust",
+    "region": "Losers Round 2",
+    "category": [
+      "Bad Girlz",
+      "Lofi Girl"
+    ],
+    "requires": "|Bad Girlz| AND |Lofi Girl|"
+  },
+  {
+    "name": "Cocktail of Swiftness",
+    "region": "Losers Round 2",
+    "category": [
+      "Discoholic",
+      "MTT! Tour",
+      "Netherrack Nightmares"
+    ],
+    "requires": "|Discoholic| AND |MTT! Tour| AND |Netherrack Nightmares|"
+  },
+  {
+    "name": "Suburban Disaster",
+    "region": "Losers Round 2",
+    "category": [
+      "River City Girls",
+      "Black Mamba Farquaaad"
+    ],
+    "requires": "|River City Girls| AND |Black Mamba Farquaaad|"
+  },
+  {
+    "name": "LIFELyNE",
+    "region": "Losers Round 2",
+    "category": [
+      "Lofi Girl",
+      "MONSTERMAU5"
+    ],
+    "requires": "|Lofi Girl| AND |MONSTERMAU5|"
+  },
+  {
+    "name": "butterflies, bitter lies",
+    "region": "Losers Round 2",
+    "category": [
+      "MTT! Tour",
+      "Forum Freakshow"
+    ],
+    "requires": "|MTT! Tour| AND |Forum Freakshow|"
+  },
+  {
+    "name": "What Humanity Needs",
+    "region": "Losers Round 2",
+    "category": [
+      "MTT! Tour",
+      "Forum Freakshow"
+    ],
+    "requires": "|MTT! Tour| AND |Forum Freakshow|"
+  },
+  {
+    "name": "Hate Everything About Me (AMV)",
+    "region": "Losers Round 2",
+    "category": [
+      "Heaven Ascension DIO",
+      "Rick Hentai"
+    ],
+    "requires": "|Heaven Ascension DIO| AND |Rick Hentai|"
+  },
+  {
+    "name": "Discovery of a Lifetime",
+    "region": "Losers Round 2",
+    "category": [
+      "Ace D. Copular",
+      "Club Bangers"
+    ],
+    "requires": "|Ace D. Copular| AND |Club Bangers|"
+  },
+  {
+    "name": "Welcome To Paradise",
+    "region": "Losers Round 2",
+    "category": [
+      "Ace D. Copular",
+      "Club Bangers"
+    ],
+    "requires": "|Ace D. Copular| AND |Club Bangers|"
+  },
+  {
+    "name": "Fresh Drippy Megamussy",
+    "region": "Losers Round 2",
+    "category": [
+      "Reanimatedd",
+      "Netherrack Nightmares",
+      "Elliana"
+    ],
+    "requires": "|Reanimatedd| AND |Netherrack Nightmares| AND |Elliana|"
+  },
+  {
+    "name": "Game Of The Year",
+    "region": "Losers Round 2",
+    "category": [
+      "Scatman & Hatman",
+      "Scott the Woz"
+    ],
+    "requires": "|Scatman & Hatman| AND |Scott the Woz|"
   },
   {
     "name": "dual song",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "gSports",
+      "Rick Hentai",
+      "Reanimatedd"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|gSports| AND |Rick Hentai| AND |Reanimatedd|"
   },
   {
-    "name": "dual song",
+    "name": "Real or Imagined",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Snailiens",
+      "MAD/EON"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Snailiens| AND |MAD/EON|"
   },
   {
-    "name": "dual song",
+    "name": "Untitled stupid mashup",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Snailiens",
+      "MAD/EON"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Snailiens| AND |MAD/EON|"
   },
   {
-    "name": "dual song",
+    "name": "I F*cking Flew / 잃어버린 현실",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Lofi Girl",
+      "Elliana"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Lofi Girl| AND |Elliana|"
   },
   {
-    "name": "dual song",
+    "name": "the universe is only 300MB",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Neil Cipher",
+      "Detective Hat Kid",
+      "River City Girls"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Neil Cipher| AND |Detective Hat Kid| AND |River City Girls|"
   },
   {
-    "name": "dual song",
+    "name": "Name On The Cobblestone (Gustavo's Inferno)",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Gustavo Rocque",
+      "Netherrack Nightmares"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Gustavo Rocque| AND |Netherrack Nightmares|"
   },
   {
-    "name": "dual song",
+    "name": "ANTONYMPHO",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Rick Hentai",
+      "MTT! Tour"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Rick Hentai| AND |MTT! Tour|"
   },
   {
-    "name": "dual song",
+    "name": "Remember What Music Is",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "MONSTERMAU5",
+      "Painful Dreamers",
+      "MAD/EON"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|MONSTERMAU5| AND |Painful Dreamers| AND |MAD/EON|"
   },
   {
-    "name": "dual song",
+    "name": "Holloback Girlz",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Bad Girlz",
+      "Club Bangers"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Bad Girlz| AND |Club Bangers|"
   },
   {
-    "name": "dual song",
+    "name": "Tears Across The Dancefloor",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Bad Girlz",
+      "Club Bangers"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Bad Girlz| AND |Club Bangers|"
   },
   {
-    "name": "dual song",
+    "name": "DON’T LET THEM TAKE YOUR HEART",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Lofi Girl",
+      "Kid Cobra"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Lofi Girl| AND |Kid Cobra|"
   },
   {
-    "name": "dual song",
+    "name": "Incelibacy Baby",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Bad Girlz",
+      "Cici",
+      "Forum Freakshow"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Bad Girlz| AND |Cici| AND |Forum Freakshow|"
   },
   {
-    "name": "dual song",
+    "name": "SKULLOJAMMA",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Guzma"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Guzma|"
   },
   {
-    "name": "dual song",
+    "name": "Battle Against a Bad Opponent",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Bad Girlz"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Bad Girlz|"
   },
   {
-    "name": "dual song",
+    "name": "It's like a dream?",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Tyler & The Grinch",
+      "Painful Dreamers"
     ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Tyler & The Grinch| AND |Painful Dreamers|"
   },
   {
-    "name": "dual song",
+    "name": "The Day The Grinch Met God",
     "region": "Losers Round 2",
     "category": [
-      "character 1",
-      "chair actor 2"
+      "Tyler & The Grinch",
+      "Scatman & Hatman"
     ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
-  },
-  {
-    "name": "dual song",
-    "region": "Losers Round 2",
-    "category": [
-      "character 1",
-      "chair actor 2"
-    ],
-    "requires": "|Discoholic| AND |Cici|"
+    "requires": "|Tyler & The Grinch| AND |Scatman & Hatman|"
   }
 ]
