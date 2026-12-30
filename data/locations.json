@@ -4847,9 +4847,9 @@
     "name": "Evil Beware!",
     "region": "Losers Round 2",
     "category": [
-      "Evil Beware!"
+      "Detective Hat Kid"
     ],
-    "requires": "|Evil Beware!|"
+    "requires": "|Detective Hat Kid|"
   },
   {
     "name": "THE GIRLZ R GIRLING",
@@ -5237,9 +5237,9 @@
     "region": "Losers Round 2",
     "category": [
       "Reanimatedd",
-      "Black Mamba Farquaaad"
+      "Black Mamba Farquaad"
     ],
-    "requires": "|Reanimatedd| AND |Black Mamba Farquaaad|"
+    "requires": "|Reanimatedd| AND |Black Mamba Farquaad|"
   },
   {
     "name": "Bop 'Em, Sock 'Em",
@@ -5272,19 +5272,19 @@
     "name": "a lover + a friend",
     "region": "Losers Round 2",
     "category": [
-      "lofi girl",
+      "Lofi Girl",
       "Rick Hentai"
     ],
-    "requires": "|lofi girl| AND |Rick Hentai|"
+    "requires": "|Lofi Girl| AND |Rick Hentai|"
   },
   {
     "name": "Call Me Sometime",
     "region": "Losers Round 2",
     "category": [
-      "lofi girl",
+      "Lofi Girl",
       "Rick Hentai"
     ],
-    "requires": "|lofi girl| AND |Rick Hentai|"
+    "requires": "|Lofi Girl| AND |Rick Hentai|"
   },
   {
     "name": "One With The Stars",
@@ -5357,9 +5357,9 @@
     "region": "Losers Round 2",
     "category": [
       "River City Girls",
-      "Black Mamba Farquaaad"
+      "Black Mamba Farquaad"
     ],
-    "requires": "|River City Girls| AND |Black Mamba Farquaaad|"
+    "requires": "|River City Girls| AND |Black Mamba Farquaad|"
   },
   {
     "name": "LIFELyNE",
